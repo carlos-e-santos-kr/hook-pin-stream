@@ -1,0 +1,1 @@
+Git hook utility that inspects a requirements file path arg and emits NDJSON audit records with UTC timestamps for unpinned packages.
